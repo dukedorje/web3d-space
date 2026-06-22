@@ -13,6 +13,9 @@ const dirname =
 // More info at: https://storybook.js.org/docs/next/writing-tests/integrations/vitest-addon
 export default defineConfig({
 	plugins: [tailwindcss(), sveltekit(), devtoolsJson()],
+	// bun:sqlite is a Bun runtime builtin — keep it out of the SSR bundle so
+	// Rollup doesn't try to resolve it at build time.
+	ssr: { external: ['bun:sqlite'] },
 	test: {
 		expect: {
 			requireAssertions: true
