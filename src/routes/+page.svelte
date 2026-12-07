@@ -3,7 +3,8 @@
 		{ href: '/world', title: 'WORLD', blurb: 'Dreamballz XELA + dingdong sky' },
 		{ href: '/mesh', title: 'MESH', blurb: 'Lightning radio world, simulated' },
 		{ href: '/splat', title: 'SPLAT', blurb: 'Gaussian splat scenes' },
-		{ href: '/boids', title: 'BOIDS', blurb: 'WebGPU compute heritage' }
+		{ href: '/boids', title: 'BOIDS', blurb: 'WebGPU compute heritage' },
+		{ href: '/candle', title: 'CANDLE', blurb: 'Spell candle — Om Bhaskaraya Namaha' }
 	];
 </script>
 

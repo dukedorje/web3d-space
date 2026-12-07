@@ -182,3 +182,8 @@ bd prime                # Refresh Beads context
 
 **Architecture in one line:** issues live in a local Dolt DB; sync uses `refs/dolt/data` on your git remote; `.beads/issues.jsonl` is a passive export. See https://github.com/gastownhall/beads/blob/main/docs/SYNC_CONCEPTS.md for details and anti-patterns.
 <!-- END BEADS CODEX SETUP -->
+
+## Spell candles
+
+- Briefs and source meshes: `cad/candles/<id>/` (first: `bhaskara-healing`). Viewer: `/candle?v=<name>`.
+- Generate a mesh: `bun scripts/meshy.ts text cad/candles/<id>` or `... image cad/candles/<id> <image>`. Needs `MESHY_API_KEY` in `.env` (Meshy Pro or higher, about 20 credits per mesh). It copies the GLB to `static/candles/<id>/`.

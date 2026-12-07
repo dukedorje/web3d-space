@@ -83,3 +83,8 @@ _Add a brief overview of your project architecture_
 ## Conventions & Patterns
 
 _Add your project-specific conventions here_
+
+## Spell candles
+
+- Briefs and source meshes: `cad/candles/<id>/` (first: `bhaskara-healing`). Viewer: `/candle?v=<name>`.
+- Generate a mesh: `bun scripts/meshy.ts text cad/candles/<id>` or `... image cad/candles/<id> <image>`. Needs `MESHY_API_KEY` in `.env` (Meshy Pro or higher, about 20 credits per mesh). It copies the GLB to `static/candles/<id>/`.
