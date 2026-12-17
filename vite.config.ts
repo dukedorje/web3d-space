@@ -42,6 +42,9 @@ function httpAssetLog(): Plugin {
 // More info at: https://storybook.js.org/docs/next/writing-tests/integrations/vitest-addon
 export default defineConfig({
 	plugins: [httpAssetLog(), tailwindcss(), sveltekit(), devtoolsJson()],
+	// bun:sqlite is a Bun runtime builtin — keep it out of the SSR bundle so
+	// Rollup doesn't try to resolve it at build time.
+	ssr: { external: ['bun:sqlite'] },
 	test: {
 		expect: {
 			requireAssertions: true
